@@ -2,7 +2,9 @@
     ↓rst ↓hwb ↑rst ↑hwb
     sudo make flash
 
-![](http://www.flickr.com/photos/thinkl33t/7985314192/)
+# Specification
+
+![pinout](http://www.flickr.com/photos/thinkl33t/7985314192/)
 
 # Reference sites
 
