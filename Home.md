@@ -4,7 +4,7 @@
 
 # Specification
 
-![pinout](http://www.flickr.com/photos/thinkl33t/7985314192/)
+![pinout](http://farm9.staticflickr.com/8455/7985314192_ef2fe72e2a.jpg)
 
 # Reference sites
 
