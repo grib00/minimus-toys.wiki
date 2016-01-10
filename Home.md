@@ -4,7 +4,7 @@
 
 # Specification
 
-![pinout](http://farm9.staticflickr.com/8455/7985314192_ef2fe72e2a.jpg)
+![pinout](https://raw.githubusercontent.com/grib00/minimus-toys/master/doc/minimus-pinout.jpeg)
 
 # Reference sites
 
